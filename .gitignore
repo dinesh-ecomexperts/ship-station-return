@@ -1,1 +1,8 @@
 node_modules
+
+# Secrets — never commit
+env/.env
+.dev.vars
+.env
+*.env
+!env/.env.example
