@@ -1,0 +1,17 @@
+name = "shipstation-return-to-finale"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# Non-secret config
+[vars]
+FINALE_ACCOUNT = "hammermadesandbox"
+# Set to "false" ONLY while testing before JWKS verification is wired up.
+# Leave it out (or "true") in production so unsigned requests are rejected.
+VERIFY_SIGNATURE = "false"
+
+# Idempotency + JWKS cache. Create with:
+#   wrangler kv namespace create RETURNS
+# then paste the printed id below.
+[[kv_namespaces]]
+binding = "RETURNS"
+id = "PASTE_KV_ID_HERE"
